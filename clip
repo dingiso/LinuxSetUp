@@ -1,0 +1,4 @@
+#!/bin/bash
+# write clipboard from stdin through OSC 52
+buf=$(cat "$@" | base64 | tr -d '\n')
+printf '\033]52;c;%s\a' "$buf"

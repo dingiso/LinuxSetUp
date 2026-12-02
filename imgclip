@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# 检查是否提供了第一个参数
+if [ -z "$1" ]; then
+  echo "错误：请提供第一个参数。"
+  exit 1
+fi
+
+# 将第一个参数与指定的URL连接
+result="https://testingcf.jsdelivr.net/gh/dingiso/Files-public/img/$1"
+
+# 使用 wl-copy 将结果写入剪贴板
+echo -n "$result" | wl-copy
